@@ -1,5 +1,5 @@
 def get_employee():
-  employee:{
+  employee={
     "id" : 1,
     "name" : "sara",
     "role" : "Dveloper"
